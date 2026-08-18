@@ -1,0 +1,180 @@
+.restaurant-card {
+  min-width: 0;
+
+  overflow: hidden;
+
+  border: 1px solid var(--border);
+  border-radius: 20px;
+
+  background: var(--surface);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-6px);
+
+  box-shadow: 0 22px 55px rgba(23, 23, 23, 0.08);
+}
+
+.restaurant-card-image {
+  position: relative;
+
+  height: 245px;
+
+  overflow: hidden;
+}
+
+.restaurant-card-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.6s ease;
+}
+
+.restaurant-card:hover .restaurant-card-image img {
+  transform: scale(1.05);
+}
+
+.restaurant-offer {
+  position: absolute;
+
+  left: 14px;
+  bottom: 14px;
+
+  padding: 7px 10px;
+
+  border-radius: 8px;
+
+  background: var(--accent);
+
+  color: white;
+
+  font-size: 7px;
+  font-weight: 700;
+
+  letter-spacing: 0.6px;
+}
+
+.restaurant-favorite {
+  position: absolute;
+
+  top: 14px;
+  right: 14px;
+
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.92);
+
+  color: var(--ink);
+
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.restaurant-favorite:hover {
+  transform: scale(1.08);
+}
+
+.restaurant-favorite.active {
+  color: var(--accent);
+}
+
+.restaurant-card-content {
+  padding: 19px;
+}
+
+.restaurant-card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 16px;
+}
+
+.restaurant-card-heading h3 {
+  color: var(--ink);
+
+  font-size: 17px;
+  font-weight: 600;
+
+  letter-spacing: -0.5px;
+}
+
+.restaurant-card-heading p {
+  margin-top: 5px;
+
+  color: var(--muted);
+
+  font-size: 8px;
+}
+
+.restaurant-rating {
+  display: flex;
+  align-items: center;
+
+  gap: 4px;
+
+  color: var(--green);
+
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.restaurant-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 15px;
+
+  margin-top: 18px;
+  padding-top: 15px;
+
+  border-top: 1px solid var(--border);
+}
+
+.restaurant-meta span {
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+
+  color: var(--muted);
+
+  font-size: 8px;
+}
+
+.restaurant-view-button {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  margin-top: 17px;
+
+  padding: 0 0 4px;
+
+  border: none;
+  border-bottom: 1px solid var(--ink);
+
+  background: transparent;
+
+  color: var(--ink);
+
+  font-size: 9px;
+  font-weight: 600;
+}
